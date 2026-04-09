@@ -1,0 +1,7 @@
+LICENSE
+README.md
+setup.py
+DJBXXC.egg-info/PKG-INFO
+DJBXXC.egg-info/SOURCES.txt
+DJBXXC.egg-info/dependency_links.txt
+DJBXXC.egg-info/top_level.txt
